@@ -4,15 +4,18 @@ import hashlib
 import json
 from pathlib import Path
 from PIL import Image
-from model import LABELS
+from compact import LABELS
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent / "challenge"
 
 
-def options():
+def options(*, test=False):
     parser = argparse.ArgumentParser()
     parser.add_argument("--full", type=Path, metavar="DIR",
                         help="ローカル台帳とDIR内の写真を照合する")
+    if test:
+        parser.add_argument('directory', type=Path, help='jiro, iekei, tonkotsu を含むテスト用フォルダ')
+        return parser.parse_args()
     return parser.parse_args().full
 
 

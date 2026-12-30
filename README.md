@@ -1,12 +1,55 @@
 # ramenAI 🍜
 
-二郎系・家系・豚骨を分類する初期の軽量版です。重みは248バイトです。
+写真1枚から二郎系・家系・豚骨を見分ける、NumPyとPillowで動く分類器です。非営利研究用の **89バイト版** と、自分で学習できる **22バイト版** を用意しました。
+
+[写真を投稿する](CONTRIBUTING.md#写真を投稿する) · [記録に挑戦する](CONTRIBUTING.md#記録に挑戦する) · [仕組みと採点方法](challenge/README.md)
+
+## 研究版v3で試す（非営利研究用）
+
+Python 3.11以上を推奨します。リポジトリのルートで実行してください。
 
 ```sh
 python -m pip install -r requirements.txt
-python challenge/train.py
-python challenge/model.py challenge/data/photos/02.jpg
-python challenge/evaluate.py
+python main.py challenge/data/photos/02.jpg
 ```
 
-[仕組みと評価方法](challenge/README.md) · [コードの利用条件](LICENSE) · [写真の利用条件](LICENSE-PHOTOS.md)
+学習済みの [research-v3.bin](research-v3.bin) を読み込むので、事前の学習は不要です。最後の行のパスを自分の写真に替えると、`jiro`（二郎系）、`iekei`（家系）、`tonkotsu`（豚骨）のいずれかを返します。対象外の写真でも3種類から選びます。写真は外部に送信しません。
+
+[main.py](main.py) は、87個の番号から整数のオーバーフローを利用して係数を復元し、残り2バイトで得点を補正します。推論コード2,225バイトと重み89バイトで合計 **2,314バイト** です。
+
+研究時の店舗別5分割で正解率は **87.4%**、候補決定後に店舗の分け方を20通り変えた平均は **82.34%** でした。固定分割はモデルの選定にも使っています。これらは分割ごとに学習した結果で、配布する重み単体の独立テスト結果ではありません。研究版とチャレンジ版で評価データが異なるため、数値は直接比較できません。
+
+## 軽量化チャレンジ（22バイト版）
+
+こちらは同梱写真で再学習できます。`train.py`、`evaluate.py`、`benchmark.py`、`repeat.py` はチャレンジ版用です。
+
+```sh
+python train.py
+python compact.py challenge/data/photos/02.jpg
+```
+
+
+推論コード2,068バイトと重み22バイトで合計 **2,090バイト** です。正解率を上げる工夫も、1バイト削る挑戦も歓迎します。
+
+```sh
+python evaluate.py
+python benchmark.py
+python repeat.py
+python -m unittest discover -s tests -v
+```
+
+上から順に、店舗別5分割交差検証、4方向の回転と推論速度の測定、店舗の再分割、自動テストです。
+
+| 同梱写真での評価 | 正解率 |
+| --- | ---: |
+| 固定5分割（0°・90°・180°・270°） | 各83.3% |
+| 店舗別5分割を20通り試した平均 | 71.25%（54.2〜79.2%） |
+
+固定分割の結果を見ながら特徴を選びました。再分割にも同じ写真を使っており、どちらも新しい写真での精度を保証するものではありません。自分の写真でテストする手順は[チャレンジガイド](challenge/README.md)をご覧ください。
+
+## 利用条件
+
+- **研究版の重み [research-v3.bin](research-v3.bin)** は非営利の研究目的に限り、ダウンロードして推論・評価に使用できます。商用利用や重みの再配布に対する許諾は含みません。この条件は作者が許諾できる権利の範囲で適用します。
+- 自作のPythonコードには [MIT License](LICENSE) を適用します。
+- 田中幹久が撮影した[同梱写真](challenge/data/photos) の利用条件は [CC BY-NC 4.0（表示・非営利）](LICENSE-PHOTOS.md) です。非営利目的での加工・再配布も対象です。適用開始時点とクレジット例はリンク先をご覧ください。
+- 外部写真は各掲載元の利用条件に従ってください。PRに外部写真や生成した重みを含めないでください。

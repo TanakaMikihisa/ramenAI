@@ -4,7 +4,7 @@
 
 ## 対象の写真
 
-田中幹久が撮影した [同梱写真](https://github.com/TanakaMikihisa/ramenAI/tree/main/challenge/data/photos) を [クリエイティブ・コモンズ 表示−非営利 4.0 国際（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/deed.ja) で提供します。各ファイルは [写真台帳](https://github.com/TanakaMikihisa/ramenAI/blob/main/challenge/data/photos.json) の SHA-256 で確認できます。
+田中幹久が撮影した [同梱写真](https://github.com/TanakaMikihisa/ramenAI/tree/b342ec01871b9fc388ad061ba16749ff54ee7ec7/challenge/data/photos) を [クリエイティブ・コモンズ 表示−非営利 4.0 国際（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/deed.ja) で提供します。各ファイルは [写真台帳](https://github.com/TanakaMikihisa/ramenAI/blob/b342ec01871b9fc388ad061ba16749ff54ee7ec7/challenge/data/photos.json) の SHA-256 で確認できます。
 
 ## 使い方
 
@@ -14,7 +14,7 @@
 
 ### クレジット例
 
-> 写真 © 田中幹久（[ramenAI / 01.jpg](https://github.com/TanakaMikihisa/ramenAI/blob/main/challenge/data/photos/01.jpg)）・[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+> 写真 © 田中幹久（[ramenAI / 01.jpg](https://github.com/TanakaMikihisa/ramenAI/blob/b342ec01871b9fc388ad061ba16749ff54ee7ec7/challenge/data/photos/01.jpg)）・[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
 
 使用した写真にリンクを差し替えてください。切り抜いた場合は「一部をトリミング」と添えます。
 
