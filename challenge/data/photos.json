@@ -1,0 +1,194 @@
+[
+  {
+    "file": "01.jpg",
+    "fold": 5,
+    "label": "jiro",
+    "group": 10,
+    "normal_fold": 4,
+    "sha256": "6a83d8cb56897f5019d4318c0a490437c9a286594566a74f24ca52b05f883377"
+  },
+  {
+    "file": "02.jpg",
+    "fold": 1,
+    "label": "jiro",
+    "group": 17,
+    "normal_fold": 2,
+    "sha256": "389ca3bb0a0ac5657f02fad1288bc5a5b434f276897271096c61dd97b02912a2"
+  },
+  {
+    "file": "03.jpg",
+    "fold": 5,
+    "label": "iekei",
+    "group": 22,
+    "normal_fold": 3,
+    "sha256": "6b9a81a8556081a53df4596f73d6198f1e8f376765309487560a137c4e5dcf4e"
+  },
+  {
+    "file": "04.jpg",
+    "fold": 3,
+    "label": "jiro",
+    "group": 23,
+    "normal_fold": 3,
+    "sha256": "8358962a21139930c537381e8c5171f6f29543ee319d1ca2751d61bc78ff64b6"
+  },
+  {
+    "file": "05.jpg",
+    "fold": 3,
+    "label": "iekei",
+    "group": 34,
+    "normal_fold": 3,
+    "sha256": "04451b1714beef31fa6d9190915ca83f943ab2814297d452d3b201828489bda4"
+  },
+  {
+    "file": "06.jpg",
+    "fold": 3,
+    "label": "tonkotsu",
+    "group": 48,
+    "normal_fold": 5,
+    "sha256": "51e56fdeae66cc95571a360948ec15a808fd2e3a9a02b92f962cee3c560de222"
+  },
+  {
+    "file": "07.jpg",
+    "fold": 4,
+    "label": "iekei",
+    "group": 54,
+    "normal_fold": 5,
+    "sha256": "455ecff78428eeb18ad29851a43dc1eb971c82d5a8f48a5dc25f447cbbaa5231"
+  },
+  {
+    "file": "08.jpg",
+    "fold": 1,
+    "label": "tonkotsu",
+    "group": 67,
+    "normal_fold": 3,
+    "sha256": "2feb313ea8b398c82ddc4cb42e29d078c54f46d4019e03b47a45c2f4500dd0fa"
+  },
+  {
+    "file": "09.jpg",
+    "fold": 4,
+    "label": "jiro",
+    "group": 83,
+    "normal_fold": 1,
+    "sha256": "c69d39b59cae7b3343ebd4ae9845ce84968153482b9cc700bf57dd30c31b25f3"
+  },
+  {
+    "file": "10.jpg",
+    "fold": 1,
+    "label": "iekei",
+    "group": 114,
+    "normal_fold": 5,
+    "sha256": "ce812cff819453a27b05f089e80173c33be1d33fad7696a7a4b414efa912e99d"
+  },
+  {
+    "file": "11.jpg",
+    "fold": 5,
+    "label": "jiro",
+    "group": 115,
+    "normal_fold": 4,
+    "sha256": "6b3dcaca6351d267a014307b365194674c82e1aa2040284f576590f45e07c2d0"
+  },
+  {
+    "file": "12.jpg",
+    "fold": 4,
+    "label": "tonkotsu",
+    "group": 5,
+    "normal_fold": 5,
+    "sha256": "495b7106308c01315476554177a0854e902edaad5f9a082466d9d3d2a52c82e3"
+  },
+  {
+    "file": "13.jpg",
+    "fold": 2,
+    "label": "jiro",
+    "group": 126,
+    "normal_fold": 2,
+    "sha256": "0529df81f25f35ad1fdffd5d126cd5f73f73b0ebcbbce469fff5e22a729fdc77"
+  },
+  {
+    "file": "14.jpg",
+    "fold": 2,
+    "label": "tonkotsu",
+    "group": 8,
+    "normal_fold": 1,
+    "sha256": "4f9f7bab43a78bc299713da27561ebcf4c5137daf042b3e10c495f57b0f2bf60"
+  },
+  {
+    "file": "15.jpg",
+    "fold": 3,
+    "label": "iekei",
+    "group": 34,
+    "normal_fold": 3,
+    "sha256": "20e584a6dc70e27d5f1d2c773d452531c16ab4885e0f8f784405324ac80bea7a"
+  },
+  {
+    "file": "16.jpg",
+    "fold": 1,
+    "label": "tonkotsu",
+    "group": 67,
+    "normal_fold": 3,
+    "sha256": "b14ccd8f65f6ef2839b1174a5790b88c0091b9cda783215a0826f6a67f1a53e7"
+  },
+  {
+    "file": "17.jpg",
+    "fold": 1,
+    "label": "tonkotsu",
+    "group": 67,
+    "normal_fold": 3,
+    "sha256": "15077b7de568d96a6a3cd75622d6e52984a4d28112e36fe5fb32d5797f4741c8"
+  },
+  {
+    "file": "18.jpg",
+    "fold": 4,
+    "label": "jiro",
+    "group": 83,
+    "normal_fold": 1,
+    "sha256": "c4d9c7d5cfa31d7ed9dd62c99ba07748db2264d7226b7ff9909b00e51260d23c"
+  },
+  {
+    "file": "19.jpg",
+    "fold": 2,
+    "label": "tonkotsu",
+    "group": 8,
+    "normal_fold": 1,
+    "sha256": "a46e6218311eae16ed1b8222167a4d7bc8b7a6e5b74b7948b93782f06aa841fb"
+  },
+  {
+    "file": "20.jpg",
+    "fold": 2,
+    "label": "iekei",
+    "group": 187,
+    "normal_fold": 3,
+    "sha256": "8d2f703b0967683187c12dfb08f01236066a9a0053e0ca1e9452652b7f964ecd"
+  },
+  {
+    "file": "21.jpg",
+    "fold": 3,
+    "label": "iekei",
+    "group": 34,
+    "normal_fold": 3,
+    "sha256": "b2e9f336f557de0380b4fec082a8c0e453ac00396e300cc6fa88485d8c65ad97"
+  },
+  {
+    "file": "22.jpg",
+    "fold": 5,
+    "label": "tonkotsu",
+    "group": 197,
+    "normal_fold": 3,
+    "sha256": "c95dcb8492f4a2643daf66e3edef4651d4297d366f7a41b4773db6108bc6fd77"
+  },
+  {
+    "file": "23.jpg",
+    "fold": 5,
+    "label": "jiro",
+    "group": 115,
+    "normal_fold": 4,
+    "sha256": "698247b4189b9bdb45f73f15433c559bc15326be14d9d4423ad7877baf1880f1"
+  },
+  {
+    "file": "24.jpg",
+    "fold": 2,
+    "label": "jiro",
+    "group": 126,
+    "normal_fold": 2,
+    "sha256": "fcef9bbe44a7c7eaaeea89b841b1afe02ce3ec8f930388336ff8fe3f0b1269a7"
+  }
+]

@@ -1,0 +1,13 @@
+/experiment/
+/ramen.bin
+__pycache__/
+/challenge/local/
+/challenge/model.bin
+/challenge/data/*
+!/challenge/data/photos.json
+!/challenge/data/sources.json
+!/challenge/data/photos/
+/challenge/data/photos/*
+!/challenge/data/photos/0[1-9].jpg
+!/challenge/data/photos/1[0-9].jpg
+!/challenge/data/photos/2[0-4].jpg
